@@ -1,0 +1,16 @@
+name,price,rating,category,brand,reviews_count,availability,free_shipping,on_sale,original_price,discount_percent
+Apple iPhone 15 Pro 128GB - Natural Titanium,999.99,5,Electronics,Apple,301,In Stock,TRUE,FALSE,,
+Samsung Galaxy S24 Ultra 256GB - Phantom Black,1199.99,4.8,Electronics,Samsung,855,Ships in 2-3 days,TRUE,FALSE,,
+Sony WH-1000XM5 Wireless Headphones,349.99,5,Electronics,Sony,1225,In Stock,TRUE,FALSE,,
+MacBook Air 13-inch M3 Chip 256GB - Space Gray,1099.99,4.7,Computers,Apple,1834,In Stock,TRUE,FALSE,,
+Nintendo Switch OLED Console - Neon Blue/Red,224.92,4.8,Gaming,Nintendo,2169,Limited quantity,TRUE,TRUE,349.99,35
+Amazon Echo Dot (5th Gen) Smart Speaker,49.99,4.2,Smart Home,Amazon,2079,Only 5 left,TRUE,FALSE,,
+iPad Air 10.9-inch 256GB Wi-Fi - Blue,749.99,4.5,Tablets,Apple,4165,Ships in 2-3 days,TRUE,FALSE,,
+Dyson V15 Detect Cordless Vacuum Cleaner,664.64,4.5,Home Appliances,Dyson,2067,Ships in 2-3 days,TRUE,TRUE,749.99,11
+Instant Pot Duo Plus 8Qt 9-in-1 Electric Pressure Cooker,87.04,4.8,Kitchen,Instant Pot,2136,Only 5 left,TRUE,TRUE,119.95,27
+Fitbit Versa 4 Fitness Smartwatch - Black/Graphite,154.2,3.9,Wearables,Fitbit,3095,Ships in 2-3 days,TRUE,TRUE,199.95,22
+Canon EOS R10 Mirrorless Camera with RF-S 18-45mm Lens,979,4.4,Photography,Canon,1856,In Stock,TRUE,FALSE,,
+LEGO Creator Expert Taj Mahal Building Kit,369.99,4.6,Toys,LEGO,1553,Only 3 left,TRUE,FALSE,,
+Bose QuietComfort 45 Bluetooth Wireless Headphones,223.31,4.8,Audio,Bose,2983,Limited quantity,TRUE,TRUE,329,32
+Yeti Rambler 20oz Tumbler with MagSlider Lid,34.99,4.4,Outdoor,Yeti,2140,Only 3 left,TRUE,FALSE,,
+Adidas Ultraboost 22 Running Shoes - Core Black,189.99,4.4,Sports,Adidas,1801,Only 3 left,TRUE,FALSE,,
